@@ -1,0 +1,279 @@
+Diseña la interfaz de “SunStay”, un sistema integral de gestión hotelera para uso interno del Hotel Tropical Sun, ubicado en Trinidad, Beni, Bolivia. El producto no es una página web comercial ni una plataforma de reservas para clientes finales; es un panel administrativo y operativo de uso interno para el personal del hotel y la gerencia.
+
+El sistema debe apoyar la gestión de:
+- reservas
+- huéspedes
+- habitaciones
+- check-in y check-out
+- facturación
+- inventario por áreas
+- control de personal
+- reserva de áreas comunes
+- reportes e indicadores de rendimiento
+
+El diseño debe transmitir una identidad visual:
+profesional, moderna, ordenada, confiable, clara, ejecutiva y operativa.
+
+La apariencia general debe reflejar un software de administración hotelera serio y bien estructurado, no una agencia de viajes, no una web turística y no una app promocional. Debe priorizar la claridad, el control visual de la información, la eficiencia operativa y la facilidad de uso para usuarios administrativos.
+
+Contexto del producto:
+SunStay será utilizado por estos actores internos:
+- recepcionista
+- administrador
+- encargado de inventario
+- gerencia
+
+Los huéspedes no interactúan directamente con el sistema. Toda la información del huésped es registrada y gestionada por el recepcionista.
+
+Objetivo del diseño:
+Crear una experiencia visual y funcional para un panel de gestión hotelero que permita organizar y centralizar procesos que actualmente suelen manejarse con registros manuales o dispersos. La interfaz debe apoyar la productividad diaria, el seguimiento de estados, la toma de decisiones y el control administrativo.
+
+Estilo visual deseado:
+- limpio
+- corporativo
+- elegante pero práctico
+- moderno sin exageración
+- visualmente sobrio
+- con buena jerarquía de información
+- orientado a dashboards, tablas, formularios y seguimiento operativo
+
+Evita:
+- estilo turístico o vacacional
+- hero sections grandes
+- ilustraciones decorativas innecesarias
+- diseño tipo marketplace
+- exceso de color
+- gradientes intensos
+- sombras pesadas
+- exceso de ornamentos
+- estética juvenil o informal
+
+Layout principal:
+Diseña el sistema en formato desktop-first.
+La estructura general debe incluir:
+1. sidebar lateral izquierda fija para navegación principal
+2. topbar superior con contexto, búsqueda, notificaciones y perfil
+3. área central de contenido con dashboard, tablas, cards, formularios, filtros y métricas
+
+Navegación principal sugerida en sidebar:
+- Dashboard
+- Reservas
+- Huéspedes
+- Habitaciones
+- Facturación
+- Inventario
+- Personal
+- Áreas comunes
+- Reportes
+
+Usa una estructura visual modular, consistente y escalable.
+
+Lineamientos de UI:
+- usa una grilla de 12 columnas en escritorio
+- utiliza auto layout y componentes reutilizables
+- mantén espaciado consistente con sistema de 8 px
+- usa bordes suaves y limpios
+- evita saturar la pantalla
+- prioriza legibilidad y escaneo rápido de datos
+- da prioridad a estados, métricas y acciones frecuentes
+
+Paleta visual:
+Usa una paleta sobria, profesional y moderna.
+La combinación debe inspirarse en:
+- tonos claros y neutros para fondos
+- un color principal elegante y corporativo
+- un color de acento para acciones principales
+- colores semánticos para estados
+
+La interfaz debe sentirse confiable y administrativa.
+Los estados deben diferenciarse claramente:
+- éxito
+- advertencia
+- error
+- información
+
+Tipografía:
+Usa una tipografía sans serif moderna, clara y fácil de leer.
+Jerarquía sugerida:
+- título principal: 24 a 28 px
+- subtítulos de sección: 18 a 20 px
+- títulos de cards: 16 px
+- texto base: 14 px
+- texto secundario o metadata: 12 px
+
+Debe leerse bien en tablas, formularios, paneles y reportes.
+
+Componentes que deben formar parte del sistema:
+- sidebar de navegación
+- header superior
+- cards de indicadores
+- tablas administrativas
+- badges o etiquetas de estado
+- formularios ordenados
+- filtros por fecha, estado, tipo y búsqueda
+- botones primarios, secundarios y terciarios
+- modales para confirmación
+- paneles o drawers para detalle rápido
+- gráficos claros y ejecutivos
+- calendarios o selectores de fecha
+- tarjetas resumen para habitaciones, reservas, huéspedes o inventario
+
+Módulos y orientación visual de cada uno:
+
+1. Dashboard principal
+Debe ser un panel ejecutivo y operativo.
+Mostrar información resumida y accionable.
+Incluir:
+- reservas activas
+- check-ins del día
+- check-outs del día
+- habitaciones disponibles
+- habitaciones ocupadas
+- pagos pendientes
+- reservas de áreas comunes
+- alertas de stock bajo
+- resumen de actividad del personal
+- indicadores mensuales
+
+El dashboard debe combinar:
+- KPI cards
+- una o dos gráficas claras
+- una tabla corta o lista de actividades recientes
+- alertas operativas destacadas
+
+2. Reservas
+Diseña una vista de gestión de reservas con:
+- tabla principal
+- filtros por fecha, estado y canal
+- búsqueda por huésped
+- acciones como crear, confirmar, modificar, cancelar, asignar habitación
+- badges de estado visibles
+- formulario de nueva reserva bien estructurado
+
+3. Huéspedes
+Diseña una vista de gestión de huéspedes con:
+- listado de huéspedes
+- ficha de detalle
+- datos personales
+- historial de reservas o estadías
+- información clara y fácil de consultar
+- diseño ordenado para registrar un nuevo huésped
+
+4. Habitaciones
+Diseña una vista para administración de habitaciones con:
+- tabla o vista tipo tablero
+- estados visuales claros: disponible, ocupada, limpieza, mantenimiento, reservada
+- filtros por tipo y estado
+- detalle de habitación
+- posibilidad de ver disponibilidad rápidamente
+
+5. Facturación
+Diseña una sección para:
+- listado de facturas
+- detalle de factura
+- estado de pago
+- método de pago
+- conceptos facturados
+- totales y subtotales
+- acciones claras para emitir, visualizar o registrar pago
+
+6. Inventario por áreas
+Este módulo es muy importante y debe diferenciarse del PMS tradicional.
+Diseña una gestión de inventario para áreas como:
+- desayuno
+- piscina
+- insumos de habitaciones
+- productos de limpieza
+
+La interfaz debe incluir:
+- listado de productos
+- stock actual
+- stock mínimo
+- movimientos de entrada y salida
+- alertas por stock bajo
+- filtros por área
+- historial de movimientos
+
+7. Personal
+Diseña una sección de control de personal con:
+- listado del personal
+- rol o cargo
+- turno
+- estado
+- datos de contacto
+- vista clara y administrativa
+- estructura pensada para coordinación operativa
+
+8. Áreas comunes
+Diseña la gestión de áreas comunes como:
+- piscina
+- salón para reuniones
+
+Debe mostrar:
+- disponibilidad
+- capacidad
+- estado
+- calendario o lista de reservas
+- formulario de reserva de área común
+- visualización clara por fecha y horario
+
+9. Reportes
+Diseña una vista de reportes con enfoque ejecutivo.
+Debe verse seria, clara y útil para gerencia.
+Incluir:
+- filtros por rango de fecha
+- métricas principales
+- ocupación
+- ingresos
+- facturación
+- reservas
+- inventario
+- uso de áreas comunes
+- tendencia mensual
+
+Usa gráficas simples, limpias y fáciles de interpretar.
+
+Lineamientos de tablas:
+- deben ser compactas pero legibles
+- encabezados claros
+- estados visibles con badges
+- acciones agrupadas de forma consistente
+- filtros siempre visibles arriba
+- búsqueda rápida
+- paginación o scroll controlado
+- no sobrecargar con demasiadas columnas secundarias
+
+Lineamientos de formularios:
+- agrupar campos por secciones lógicas
+- etiquetas encima del campo
+- campos obligatorios visibles
+- validación clara
+- acciones principales fáciles de encontrar
+- diseño práctico y administrativo
+
+Lineamientos de experiencia:
+- el sistema debe sentirse ágil
+- cada pantalla debe tener propósito claro
+- debe ser fácil distinguir información importante
+- la navegación debe ser intuitiva
+- el diseño debe apoyar procesos reales del hotel
+- la interfaz debe facilitar control, seguimiento y toma de decisiones
+
+Accesibilidad:
+- contraste adecuado
+- nunca depender solo del color para representar estado
+- estados interactivos visibles
+- tamaño de tipografía legible
+- botones y campos con estados claros
+
+Resultado esperado:
+Genera una propuesta visual completa para SunStay como panel de gestión hotelero web, incluyendo:
+- estilo visual general
+- sistema de navegación
+- dashboard principal
+- componentes base
+- vistas administrativas clave
+- diseño coherente entre módulos
+- interfaz profesional, clara y orientada a operación interna
+
+La propuesta debe parecer un software real de gestión hotelera, listo para crecer como producto digital administrativo.
