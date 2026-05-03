@@ -1,10 +1,15 @@
-import { Search, Bell, User } from 'lucide-react';
+import { Search, Bell } from 'lucide-react';
+import UserProfileMenu from './UserProfileMenu';
 
 interface HeaderProps {
   title: string;
+  userName: string;
+  userRole: string;
+  onNavigateToProfile: () => void;
+  onLogout: () => void;
 }
 
-export default function Header({ title }: HeaderProps) {
+export default function Header({ title, userName, userRole, onNavigateToProfile, onLogout }: HeaderProps) {
   return (
     <header className="h-16 bg-card border-b border-border flex items-center justify-between" style={{ padding: '0 32px' }}>
       <div>
@@ -35,12 +40,12 @@ export default function Header({ title }: HeaderProps) {
           <span className="absolute top-1 right-1 w-2 h-2 bg-destructive rounded-full"></span>
         </button>
 
-        <button className="flex items-center hover:bg-secondary transition-colors" style={{ gap: '8px', padding: '8px 12px', borderRadius: '10px' }}>
-          <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center">
-            <User className="w-4 h-4" />
-          </div>
-          <span style={{ fontSize: '14px', fontWeight: 500 }}>Admin</span>
-        </button>
+        <UserProfileMenu
+          userName={userName}
+          userRole={userRole}
+          onNavigateToProfile={onNavigateToProfile}
+          onLogout={onLogout}
+        />
       </div>
     </header>
   );

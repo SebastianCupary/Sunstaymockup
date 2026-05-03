@@ -9,9 +9,10 @@ interface KPICardProps {
     isPositive: boolean;
   };
   variant?: 'default' | 'primary' | 'accent';
+  onClick?: () => void;
 }
 
-export default function KPICard({ title, value, icon: Icon, trend, variant = 'default' }: KPICardProps) {
+export default function KPICard({ title, value, icon: Icon, trend, variant = 'default', onClick }: KPICardProps) {
   const variantStyles = {
     default: 'bg-card',
     primary: 'bg-primary text-primary-foreground',
@@ -25,7 +26,11 @@ export default function KPICard({ title, value, icon: Icon, trend, variant = 'de
   };
 
   return (
-    <div className={`${variantStyles[variant]} border border-border`} style={{ padding: '24px', borderRadius: '12px' }}>
+    <div
+      className={`${variantStyles[variant]} border border-border ${onClick ? 'cursor-pointer hover:scale-105 transition-transform' : ''}`}
+      style={{ padding: '24px', borderRadius: '12px' }}
+      onClick={onClick}
+    >
       <div className="flex items-start justify-between" style={{ marginBottom: '16px' }}>
         <div>
           <p className={variant === 'default' ? 'text-muted-foreground' : 'opacity-90'} style={{ fontSize: '14px', marginBottom: '8px' }}>
